@@ -1,8 +1,6 @@
 With SQLCLR Builder you can create, modify, and maintain CLR assemblies in SQL using only SSMS and stored procedures.  (You don't need to use Visual Studio.)
 
-Using .NET CLR (Common Library Runtime) assemblies in Microsoft SQL can be a great way to to extend the capabilities of SQL Server.  
-
-[Argue Somewhere Else](Argue Somewhere Else)
+Using .NET CLR (Common Library Runtime) assemblies in Microsoft SQL can be a great way to to extend the capabilities of SQL Server.  [Argue Somewhere Else](Argue Somewhere Else)
 
 However, creating and deploying .NET CLR assemblies in SQL does create some challenge.
 
