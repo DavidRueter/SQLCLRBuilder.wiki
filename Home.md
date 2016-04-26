@@ -16,7 +16,7 @@ However, creating and deploying .NET CLR assemblies in SQL does create some chal
 
 1. Setting up new server or new database can be tricky, as all configuration for the CLR assemblies need to be added (by hand).
 
-1.) Database-centric change control doesn't have visibility into CLR assembly changes.
+1. Database-centric change control doesn't have visibility into CLR assembly changes.
 
 This SQLCLR Builder project helps mitigate all of these concerns.  It allows creation of a stored procedure that actually contains the C# source code for a SQL CLR assembly.  When executed, the stored procedure builds the C# source, creates the assembly, creates the wrapper stored procedures, and creates security objects (asymmetric keys, corresponding deactivated logins, etc.)
 
