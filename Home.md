@@ -2,12 +2,14 @@ Using .NET CLR (Common Library Runtime) assemblies in Microsoft SQL can be a gre
 
 [Argue Somewhere Else](Argue Somewhere Else)
 
-Some people have a very narrow view of how SQL should be used:  for storage of data only...and maybe for enforcing referential integrity and possibly for CRUD (Create, Retrieve, Update and Delete) procedures.  These people would say that any other functionality belongs in the application, and does not belong in the database.
+Creating and deploying .NET CLR assemblies in SQL does create some challenge.
 
-Other people have a much broader view of how SQL should be used:  for storage of data, enforcing referential integrity, and CRUD procedures, but also for manipulating data, managing access control, and implementing business rules that interact with data.
+1. CLR assemblies means that a .NET developer needs to be involved with the database.  DBA's often don't want developers in the database, yet DBA's are rarely .NET developers themselves.  This conflict limits use of CLR assemblies.
 
-Still other people see that SQL can be used as an application server that can provide a wide range of functionality.
+1. Managing CLR assemblies the "Microsoft way" requires use of Visual Studio:  a tool that may not be part of the normal workflow of the DBA.
 
-Your appetite for using SQL CLR will depend on what kind of view you have of the appropriate use of SQL.  If you are a "data only" person, you may be opposed to using SQL CLR assemblies at all.  But even then, there are a number of useful thinks you can do with a CLR assembly that may tempt you to change your mind.
+1. Databases can be changed dynamically: tables, columns, indexes, stored procedures and more can all be created, removed, and modified.  Throw a CLR assembly in the mix...and things tend to become somewhat more ridged.  Modifications may require a .NET developer.  At a minimum they typically require getting out of SSMS and into Visual Studio.  And then, deploying updated assemblies to multiple databases is a challenging and time-consuming endeavor.  In other words, CLR assemblies can reduce agility.
 
-My point is this:  .NET CLR assemblies in MSSQL can be misused, and may not be the right tool for every environment or every problem.  At the same time, .NET CLR assemblies are incredibly useful, and when used appropriately, can add a great deal of agility to your MSSQL-based applications and environments.
+1. Security can be compromised if CLR assemblies are not installed properly.
+
+This SQLCLRBuilder project helps mitigate all of these concerns.
