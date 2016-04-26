@@ -12,4 +12,4 @@ This project provides you with a simple way to create and deploy .NET CLR assemb
 
 I say this because over the years I have received almost hostile reactions from people when I have discussed uses for extending MSSQL with COM or .NET assemblies.  I'm not interested in the "You shouldn't do that in SQL" kinds of objections:  you are welcome to your own opinions, but I feel no need and have no interest in either defending my opinions or trying to change yours.
 
-Finally, I think one root to many objections about SQL SLR have to do with complexity and security implications.  This SQLCLRBuilder helps mitigate these issues.  In other words, if you are using .NET CLR assemblies with SQL, SQLCLRBuilder will help you do this with less effort, and with greater consisency an dlower risk.
+Finally, I think one root to many objections about SQL SLR have to do with complexity and security implications.  This SQLCLRBuilder helps mitigate these issues.  In other words, if you are using .NET CLR assemblies with SQL, SQLCLRBuilder will help you do this with less effort, and with greater consisency and lower risk.
