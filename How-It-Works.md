@@ -4,18 +4,3 @@ For example, spsysBuildCLR_GetHTTP implements a CLR assembly that provides the a
 
 After execution of spsysBuildCLR_GetHTTP, you have a new SQL stored procedure (sputilGetHTTP_CLR) that you can call to make HTTP requests and retrieve the responses.  For example:
 
-`DECLARE @Buf varbinary(MAX)`
-`DECLARE @ErrorMsg nvarchar(MAX)`
-
-`EXEC opsstream.sputilGetHTTP_CLR`
-  `@URL = 'http://www.google.com',`
-  `@Cookies = NULL,`
-  `@DataToSend = NULL,`
-  `@ResponseBinary = @Buf OUTPUT,`
-  `@ErrorMsg = @ErrorMsg OUTPUT`
-  
-`IF @ErrorMsg IS NOT NULL BEGIN`
-  `PRINT 'An Error occured: ' + @ErrorMsg`
-`END`
-
-`PRINT CAST(@Buf AS varchar(MAX))`
